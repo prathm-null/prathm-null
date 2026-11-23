@@ -1,16 +1,15 @@
-## Hi there 👋
+### Hey, I'm Prathmesh 👋
 
-<!--
-**prathm-null/prathm-null** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Second-year Computer Science & Engineering student building fast, low-memory desktop utilities and automation tools in Python.
 
-Here are some ideas to get you started:
+#### 🛠️ Currently working on
+- **DownSort** — Event-driven Windows download organizer with partial-download staging and a dark Tkinter HUD
+- **WeatherApp** — Minimalist desktop weather client using Open-Meteo Geocoding & Forecast APIs
+- **DSA & Problem Solving** — Practicing data structures and algorithms in Python
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### ⚡ Tools & Stack
+`Python 3` · `C` · `Tkinter` · `PySide6` · `Git` · `Linux / Windows`
+
+#### 📫 Connect
+- GitHub: [@prathm-null](https://github.com/prathm-null)
+- Email: prathameshkofficial07@gmail.com
