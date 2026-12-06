@@ -1,15 +1,48 @@
-### Hey, I'm Prathmesh 👋
+<div align="center">
 
-Second-year Computer Science & Engineering student building fast, low-memory desktop utilities and automation tools in Python.
+# Prathmesh Kadam (`@prathm-null`)
 
-#### 🛠️ Currently working on
-- **DownSort** — Event-driven Windows download organizer with partial-download staging and a dark Tkinter HUD
-- **WeatherApp** — Minimalist desktop weather client using Open-Meteo Geocoding & Forecast APIs
-- **DSA & Problem Solving** — Practicing data structures and algorithms in Python
+**Computer Science & Engineering Undergrad · Building lightweight, zero-bloat systems from first principles**
 
-#### ⚡ Tools & Stack
-`Python 3` · `C` · `Tkinter` · `PySide6` · `Git` · `Linux / Windows`
+[![Instagram](https://img.shields.io/badge/Instagram-@prathm.dev-111111?style=flat-square&logo=instagram&logoColor=white)](https://instagram.com/prathm.dev)
+[![GitHub](https://img.shields.io/badge/GitHub-prathm--null-111111?style=flat-square&logo=github&logoColor=white)](https://github.com/prathm-null)
+[![Live App](https://img.shields.io/badge/Live_Demo-SlateCast-00C853?style=flat-square&logo=render&logoColor=white)](https://slatecast.onrender.com)
 
-#### 📫 Connect
-- GitHub: [@prathm-null](https://github.com/prathm-null)
-- Email: prathameshkofficial07@gmail.com
+*योगः कर्मसु कौशलम् — Excellence in action.*
+
+</div>
+
+---
+
+### Featured Projects
+
+#### 1. [SlateCast](https://github.com/prathm-null/SlateCast) — Zero-Dependency Real-Time Collaborative Whiteboard
+* **Live App:** [slatecast.onrender.com](https://slatecast.onrender.com) *(hosted on Render free tier — allow ~50s on cold start)*
+* **Stack:** Python · FastAPI · WebSockets · HTML5 Canvas · Vanilla JS
+* **Architecture Highlights:**
+  * Built from scratch without heavy frontend frameworks or external databases; runs over the internet or completely offline on a local LAN/hotspot via a single `server.py` file.
+  * Normalizes pointer coordinates to a resolution-independent `0.0000–1.0000` space, compressing stroke packets to **~60 bytes** for near-zero latency across mismatched mobile and desktop screens.
+  * Implements a server-authoritative **"Pass the Chalk" 5-minute Co-Admin timer** alongside a retained-mode vector scene graph supporting object selection, resizing, and non-destructive undo.
+
+#### 2. [DownSort v1.0](https://github.com/prathm-null/DownSort) — Automated Windows Downloads Organizer
+* **Download:** [DownSort_Setup_v1.0.exe (GitHub Releases)](https://github.com/prathm-null/DownSort/releases/latest)
+* **Stack:** Python · Watchdog / File System Automation · PyInstaller · Inno Setup
+* **Highlights:**
+  * Monitors and automatically classifies incoming downloads by file type with safe in-progress copy handling.
+  * Packaged into a standalone Windows binary and wrapped in a custom-branded dark-mode installer (`v1.0`) requiring zero Python setup for end users.
+
+---
+
+### Core Stack & Focus
+
+* **Languages:** Python, C, C++, JavaScript (ES6+), HTML5 / CSS3
+* **Backend & Systems:** FastAPI, WebSockets, REST APIs, Linux / Windows Tooling, Git
+* **Currently Exploring:** Data Structures & Algorithms (Python 3), Real-Time Distributed State Sync, and Desktop Packaging
+
+---
+
+<div align="center">
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=prathm-null&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117)
+
+</div>
