@@ -26,10 +26,16 @@
 
 #### 2. [DownSort v1.0](https://github.com/prathm-null/DownSort) — Automated Windows Downloads Organizer
 * **Download:** [DownSort_Setup_v1.0.exe (GitHub Releases)](https://github.com/prathm-null/DownSort/releases/latest)
-* **Stack:** Python · Watchdog / File System Automation · PyInstaller · Inno Setup
+* **Stack:** Python · Event-Driven File System Automation · PyInstaller · Inno Setup
 * **Highlights:**
   * Monitors and automatically classifies incoming downloads by file type with safe in-progress copy handling.
   * Packaged into a standalone Windows binary and wrapped in a custom-branded dark-mode installer (`v1.0`) requiring zero Python setup for end users.
+
+#### 3. [WeatherApp](https://github.com/prathm-null/WeatherApp) — Dark-Themed Desktop Weather GUI
+* **Stack:** Python · Open-Meteo API · Desktop GUI
+* **Highlights:**
+  * Fetches real-time meteorological data and forecasts via the Open-Meteo REST API without requiring proprietary API keys.
+  * Features a clean, distraction-free dark-mode desktop interface built in Python.
 
 ---
 
@@ -43,6 +49,6 @@
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=prathm-null&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117)
+[![GitHub Streak](https://streak-stats.demolab.com?user=prathm-null&theme=tokyonight&hide_border=true&background=0d1117)](https://git.io/streak-stats)
 
 </div>
