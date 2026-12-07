@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1E1B2E,100:7F1D1D&height=110&section=header&animation=fadeIn" width="100%" />
 
 <p align="center">
-  <a href="https://github.com/prathm-null">
+  <a href="https://www.linkedin.com/in/prathmesh-kadam-683901384/">
     <img src="https://images.weserv.nl/?url=github.com/prathm-null.png&w=240&h=240&fit=cover&mask=circle" width="120" height="120" alt="Prathmesh Kadam" />
   </a>
   <img src="./assets/hud-ring.svg" width="24" height="120" alt="" />
@@ -17,7 +17,7 @@
 <br />
 
 [![Instagram](https://img.shields.io/badge/Instagram-@prathm.dev-0D1117?style=flat-square&logo=instagram&logoColor=DC2626)](https://instagram.com/prathm.dev)
-[![GitHub](https://img.shields.io/badge/GitHub-prathm--null-0D1117?style=flat-square&logo=github&logoColor=F3F4F6)](https://github.com/prathm-null)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Prathmesh_Kadam-0D1117?style=flat-square&logo=linkedin&logoColor=7C3AED)](https://www.linkedin.com/in/prathmesh-kadam-683901384/)
 [![SlateCast Live](https://img.shields.io/badge/Live-SlateCast-DC2626?style=flat-square&logo=render&logoColor=white)](https://slatecast.onrender.com)
 
 *योगः कर्मसु कौशलम् — Excellence in action.*
