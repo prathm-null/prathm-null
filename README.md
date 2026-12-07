@@ -1,9 +1,14 @@
 <div align="center">
 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1E1B2E,100:7F1D1D&height=110&section=header&animation=fadeIn" width="100%" />
+
 <img src="./header.svg" width="100%" alt="PRATHMESH KADAM" />
 
-<sub><strong>CSE Undergrad · Building lightweight, zero-bloat software from first principles</strong></sub>
----
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=2800&pause=900&color=DC2626&background=0D1117&center=true&vCenter=true&width=620&lines=prathm-null+%C2%B7+CSE+Undergrad+%C2%B7+Systems+%26+Automation;Building+lightweight%2C+zero-bloat+software+from+scratch;Python+%C2%B7+C+%C2%B7+C%2B%2B+%C2%B7+FastAPI+%C2%B7+WebSockets;Aut+viam+inveniam+aut+faciam." alt="Typing SVG" />
+</a>
+
+</div>
 
 ### Shipped Work
 
