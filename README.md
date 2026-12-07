@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:181226,100:0D1117&height=28&section=header" width="100%" />
-
 <a href="https://github.com/prathm-null">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=28&duration=1800&pause=3000&color=F3F4F6&background=0D1117&center=true&vCenter=true&width=680&height=55&lines=PS+C%3A%5Cprathm-null%3E+PRATHMESH+KADAM;PS+C%3A%5Cprathm-null%3E+Aut+viam+inveniam+aut+faciam." alt="PowerShell Name Prompt" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=30&duration=220&pause=10&color=F3F4F6&background=0D1117&center=true&vCenter=true&width=640&height=52&lines=%239X%40!%25%24%26*01_%237Z;P9X%40!%25%24%26*01_%237Z;PRX%40!%25%24%26*01_%237Z;PRA%40!%25%24%26*01_%237Z;PRAT!%25%24%26*01_%237Z;PRATH%25%24%26*01_%237Z;PRATHM%24%26*01_%237Z;PRATHME%26*01_%237Z;PRATHMES*01_%237Z;PRATHMESH01_%237Z;PRATHMESH+1_%237Z;PRATHMESH+K_%237Z;PRATHMESH+KA%237Z;PRATHMESH+KAD7Z;PRATHMESH+KADAZ;PRATHMESH+KADAM" alt="PRATHMESH KADAM" />
 </a>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:DC2626,100:0D1117&height=2&section=header" width="55%" />
 
 <br />
 
@@ -19,7 +19,6 @@
 *योगः कर्मसु कौशलम् — Excellence in action.*
 
 </div>
-
 ---
 
 ### Shipped Work
