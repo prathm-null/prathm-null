@@ -94,9 +94,9 @@
   <rect x="13" y="84" width="112" height="22" rx="5" fill="#161B22" stroke="#262D3D" stroke-width="1" />
   <text x="69" y="99" text-anchor="middle" class="pill" fill="#E5E7EB">IG · @prathm.dev</text>
 
-  <rect x="133" y="84" width="114" height="22" rx="5" fill="#161B22" stroke="#262D3D" stroke-width="1" />
-  <text x="190" y="99" text-anchor="middle" class="pill" fill="#E5E7EB">GH · prathm-null</text>
+  <rect x="133" y="84" width="128" height="22" rx="5" fill="#161B22" stroke="#262D3D" stroke-width="1" />
+  <text x="197" y="99" text-anchor="middle" class="pill" fill="#E5E7EB">IN · Prathmesh</text>
 
-  <rect x="255" y="84" width="118" height="22" rx="5" fill="#DC2626" />
-  <text x="314" y="99" text-anchor="middle" class="pill" fill="#FFFFFF">● LIVE SLATECAST</text>
+  <rect x="269" y="84" width="118" height="22" rx="5" fill="#DC2626" />
+  <text x="328" y="99" text-anchor="middle" class="pill" fill="#FFFFFF">● LIVE SLATECAST</text>
 </svg>
