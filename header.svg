@@ -1,5 +1,5 @@
-<svg width="800" height="80" viewBox="0 0 800 80" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <rect width="800" height="80" fill="#0D1117" />
+<svg width="800" height="64" viewBox="0 0 800 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="64" fill="#0D1117" />
   
   <style>
     .text {
@@ -74,7 +74,4 @@
     PRATHMESH KADAM
     <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.37;0.38;1" dur="4.5s" repeatCount="indefinite" />
   </text>
-
-  
-  <line x1="215" y1="62" x2="585" y2="62" stroke="#DC2626" stroke-width="2" stroke-linecap="round" />
 </svg>
