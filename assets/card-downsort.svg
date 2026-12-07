@@ -1,0 +1,50 @@
+<svg width="800" height="148" viewBox="0 0 800 148" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="148" fill="#0D1117" />
+
+  
+  <rect x="6" y="6" width="788" height="136" rx="14" fill="#131720" />
+
+  
+  <rect x="6" y="6" width="788" height="136" rx="14" stroke="#7C3AED" stroke-width="3" fill="none">
+    <animate attributeName="stroke-opacity" values="0.12;0.65;0.15;0.85;0.12;0.12" keyTimes="0;0.12;0.22;0.34;0.55;1" dur="2.6s" begin="0.4s" repeatCount="indefinite" />
+  </rect>
+
+  
+  <rect x="6" y="6" width="788" height="136" rx="14" stroke="#7C3AED" stroke-width="1.2" fill="none">
+    <animate attributeName="stroke-opacity" values="0.35;1;0.45;1;0.35;0.35" keyTimes="0;0.12;0.22;0.34;0.55;1" dur="2.6s" begin="0.4s" repeatCount="indefinite" />
+  </rect>
+
+  
+  <circle cx="30" cy="33" r="4.5" fill="#7C3AED">
+    <animate attributeName="opacity" values="0.4;1;0.4" dur="1.3s" begin="0.4s" repeatCount="indefinite" />
+  </circle>
+
+  
+  <text x="44" y="38" fill="#F3F4F6" font-family="&#39;JetBrains Mono&#39;, Consolas, monospace" font-size="16" font-weight="700">
+    02 / DownSort v1.0
+  </text>
+  <text x="234" y="38" fill="#9CA3AF" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, sans-serif" font-size="13.5" font-style="italic">
+    — Automated Windows Downloads Organizer
+  </text>
+
+  
+  <text x="26" y="66" fill="#D1D5DB" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, sans-serif" font-size="13">
+    Event-driven file classifier that watches incoming downloads, waits safely for active transfers to finish,
+  </text>
+  <text x="26" y="86" fill="#D1D5DB" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, sans-serif" font-size="13">
+    and routes files by category. Packaged as a standalone binary with a custom dark-mode Windows installer.
+  </text>
+
+  
+  <rect x="26" y="104" width="138" height="22" rx="6" fill="#7C3AED" />
+  <text x="95" y="119" text-anchor="middle" fill="#FFFFFF" font-family="&#39;JetBrains Mono&#39;, Consolas, monospace" font-size="11" font-weight="700">v1.0 INSTALLER</text>
+
+  <rect x="172" y="104" width="64" height="22" rx="6" fill="#1E2430" />
+  <text x="204" y="119" text-anchor="middle" fill="#9CA3AF" font-family="&#39;JetBrains Mono&#39;, Consolas, monospace" font-size="11">Python</text>
+
+  <rect x="244" y="104" width="96" height="22" rx="6" fill="#1E2430" />
+  <text x="292" y="119" text-anchor="middle" fill="#9CA3AF" font-family="&#39;JetBrains Mono&#39;, Consolas, monospace" font-size="11">PyInstaller</text>
+
+  <rect x="348" y="104" width="92" height="22" rx="6" fill="#1E2430" />
+  <text x="394" y="119" text-anchor="middle" fill="#9CA3AF" font-family="&#39;JetBrains Mono&#39;, Consolas, monospace" font-size="11">Inno Setup</text>
+</svg>
