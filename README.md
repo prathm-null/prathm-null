@@ -2,18 +2,13 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1E1B2E,100:7F1D1D&height=110&section=header&animation=fadeIn" width="100%" />
 
-<table>
-  <tr>
-    <td align="center" valign="middle" style="border:none;">
-      <a href="https://github.com/prathm-null">
-        <img src="https://images.weserv.nl/?url=github.com/prathm-null.png&w=108&h=108&fit=cover&mask=circle" width="54" height="54" alt="Prathmesh Kadam" />
-      </a>
-    </td>
-    <td align="center" valign="middle" style="border:none;">
-      <img src="./header.svg" width="540" alt="PRATHMESH KADAM" />
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://github.com/prathm-null">
+    <img src="https://images.weserv.nl/?url=github.com/prathm-null.png&w=172&h=172&fit=cover&mask=circle" width="86" height="86" alt="Prathmesh Kadam" />
+  </a>
+  <img src="./assets/hud-ring.svg" width="24" height="86" alt="" />
+  <img src="./header.svg" width="460" height="86" alt="PRATHMESH KADAM" />
+</p>
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=2800&pause=900&color=DC2626&background=0D1117&center=true&vCenter=true&width=620&lines=prathm-null+%C2%B7+CSE+Undergrad+%C2%B7+Systems+%26+Automation;Building+lightweight%2C+zero-bloat+software+from+scratch;Python+%C2%B7+C+%C2%B7+C%2B%2B+%C2%B7+FastAPI+%C2%B7+WebSockets;Aut+viam+inveniam+aut+faciam." alt="Typing SVG" />
