@@ -21,6 +21,10 @@
 
 <br />
 
+<img src="./assets/whoami.svg" width="100%" alt="whoami --status" />
+
+<br />
+
 [![Instagram](https://img.shields.io/badge/Instagram-@prathm.dev-0D1117?style=flat-square&logo=instagram&logoColor=DC2626)](https://instagram.com/prathm.dev)
 [![GitHub](https://img.shields.io/badge/GitHub-prathm--null-0D1117?style=flat-square&logo=github&logoColor=F3F4F6)](https://github.com/prathm-null)
 [![SlateCast Live](https://img.shields.io/badge/Live-SlateCast-DC2626?style=flat-square&logo=render&logoColor=white)](https://slatecast.onrender.com)
@@ -59,13 +63,9 @@
 
 </div>
 
----
+<br />
 
 <div align="center">
-
-[![GitHub Streak](https://streak-stats.demolab.com?user=prathm-null&background=0D1117&border=1F2937&stroke=1F2937&ring=DC2626&fire=7C3AED&currStreakNum=F3F4F6&sideNums=F3F4F6&currStreakLabel=DC2626&sideLabels=9CA3AF&dates=6B7280)](https://git.io/streak-stats)
-
-<br />
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1E1B2E,100:7F1D1D&height=95&section=footer&text=Aut%20viam%20inveniam%20aut%20faciam.&fontSize=15&fontColor=F3F4F6&fontAlignY=65&animation=fadeIn" width="100%" />
 
