@@ -1,15 +1,19 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1E1B2E,100:7F1D1D&height=170&section=header&text=PRATHMESH%20KADAM&fontSize=36&fontColor=F3F4F6&fontAlignY=38&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:181226,100:0D1117&height=28&section=header" width="100%" />
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=2800&pause=900&color=DC2626&center=true&vCenter=true&width=620&lines=prathm-null+%C2%B7+CSE+Undergrad+%C2%B7+Systems+%26+Automation;Building+lightweight%2C+zero-bloat+software+from+scratch;Python+%C2%B7+C+%C2%B7+C%2B%2B+%C2%B7+FastAPI+%C2%B7+WebSockets;Aut+viam+inveniam+aut+faciam." alt="Typing SVG" />
+<a href="https://github.com/prathm-null">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=28&duration=1800&pause=3000&color=F3F4F6&background=0D1117&center=true&vCenter=true&width=680&height=55&lines=PS+C%3A%5Cprathm-null%3E+PRATHMESH+KADAM;PS+C%3A%5Cprathm-null%3E+Aut+viam+inveniam+aut+faciam." alt="PowerShell Name Prompt" />
 </a>
 
 <br />
 
-[![Instagram](https://img.shields.io/badge/Instagram-@prathm.dev-161B22?style=flat-square&logo=instagram&logoColor=DC2626)](https://instagram.com/prathm.dev)
-[![GitHub](https://img.shields.io/badge/GitHub-prathm--null-161B22?style=flat-square&logo=github&logoColor=F3F4F6)](https://github.com/prathm-null)
+<sub><strong>CSE Undergrad · Building lightweight, zero-bloat software from first principles</strong></sub>
+
+<br /><br />
+
+[![Instagram](https://img.shields.io/badge/Instagram-@prathm.dev-0D1117?style=flat-square&logo=instagram&logoColor=DC2626)](https://instagram.com/prathm.dev)
+[![GitHub](https://img.shields.io/badge/GitHub-prathm--null-0D1117?style=flat-square&logo=github&logoColor=F3F4F6)](https://github.com/prathm-null)
 [![SlateCast Live](https://img.shields.io/badge/Live-SlateCast-DC2626?style=flat-square&logo=render&logoColor=white)](https://slatecast.onrender.com)
 
 *योगः कर्मसु कौशलम् — Excellence in action.*
@@ -30,10 +34,10 @@
       </sub>
       <br /><br />
       <a href="https://slatecast.onrender.com"><img src="https://img.shields.io/badge/Live_Demo-slatecast.onrender.com-DC2626?style=flat-square" /></a>
-      <img src="https://img.shields.io/badge/Python-161B22?style=flat-square&logo=python&logoColor=9CA3AF" />
-      <img src="https://img.shields.io/badge/FastAPI-161B22?style=flat-square&logo=fastapi&logoColor=9CA3AF" />
-      <img src="https://img.shields.io/badge/WebSockets-161B22?style=flat-square" />
-      <img src="https://img.shields.io/badge/HTML5_Canvas-161B22?style=flat-square&logo=html5&logoColor=9CA3AF" />
+      <img src="https://img.shields.io/badge/Python-0D1117?style=flat-square&logo=python&logoColor=9CA3AF" />
+      <img src="https://img.shields.io/badge/FastAPI-0D1117?style=flat-square&logo=fastapi&logoColor=9CA3AF" />
+      <img src="https://img.shields.io/badge/WebSockets-0D1117?style=flat-square" />
+      <img src="https://img.shields.io/badge/HTML5_Canvas-0D1117?style=flat-square&logo=html5&logoColor=9CA3AF" />
     </td>
   </tr>
   <tr>
@@ -45,9 +49,9 @@
       </sub>
       <br /><br />
       <a href="https://github.com/prathm-null/DownSort/releases/latest"><img src="https://img.shields.io/badge/Download-v1.0_Installer-7C3AED?style=flat-square" /></a>
-      <img src="https://img.shields.io/badge/Python-161B22?style=flat-square&logo=python&logoColor=9CA3AF" />
-      <img src="https://img.shields.io/badge/PyInstaller-161B22?style=flat-square" />
-      <img src="https://img.shields.io/badge/Inno_Setup-161B22?style=flat-square" />
+      <img src="https://img.shields.io/badge/Python-0D1117?style=flat-square&logo=python&logoColor=9CA3AF" />
+      <img src="https://img.shields.io/badge/PyInstaller-0D1117?style=flat-square" />
+      <img src="https://img.shields.io/badge/Inno_Setup-0D1117?style=flat-square" />
     </td>
   </tr>
   <tr>
@@ -58,8 +62,8 @@
         Minimalist Python desktop GUI pulling live meteorological data and forecasts from the Open-Meteo REST API with zero API-key overhead.
       </sub>
       <br /><br />
-      <img src="https://img.shields.io/badge/Python-161B22?style=flat-square&logo=python&logoColor=9CA3AF" />
-      <img src="https://img.shields.io/badge/Open--Meteo_API-161B22?style=flat-square" />
+      <img src="https://img.shields.io/badge/Python-0D1117?style=flat-square&logo=python&logoColor=9CA3AF" />
+      <img src="https://img.shields.io/badge/Open--Meteo_API-0D1117?style=flat-square" />
     </td>
   </tr>
 </table>
@@ -80,6 +84,6 @@
 
 <br />
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1E1B2E,100:7F1D1D&height=90&section=footer&text=Aut%20viam%20inveniam%20aut%20faciam.&fontSize=15&fontColor=9CA3AF&fontAlignY=65" width="100%" />
+<sub><em>"Aut viam inveniam aut faciam."</em> — I shall either find a way or make one.</sub>
 
 </div>
