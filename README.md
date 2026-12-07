@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,25:1E1B2E,50:7F1D1D,75:1E1B2E,100:0D1117&height=36&section=header&animation=fadeIn" width="100%" />
+<img src="./assets/neural-header.svg" width="100%" alt="" />
 
 <p align="center">
   <a href="https://www.linkedin.com/in/prathmesh-kadam-683901384/">
@@ -64,6 +64,6 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,25:1E1B2E,50:450A0A,75:1E1B2E,100:0D1117&height=64&section=footer&text=Aut%20viam%20inveniam%20aut%20faciam.&fontSize=14&fontColor=D1D5DB&fontAlignY=55&animation=fadeIn" width="100%" />
+<img src="./assets/neural-footer.svg" width="100%" alt="Aut viam inveniam aut faciam." />
 
 </div>
