@@ -3,7 +3,7 @@
 <img src="./assets/neural-header.svg" width="100%" alt="" />
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/prathmesh-kadam-683901384/">
+  <a href="https://www.linkedin.com/in/prathmesh-kadam-null/">
     <img src="https://images.weserv.nl/?url=github.com/prathm-null.png&w=240&h=240&fit=cover&mask=circle" width="120" height="120" alt="Prathmesh Kadam" />
   </a>
   <img src="./assets/hud-ring.svg" width="24" height="120" alt="" />
