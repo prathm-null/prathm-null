@@ -21,10 +21,6 @@
 
 <br />
 
-<img src="./assets/whoami.svg" width="100%" alt="whoami --status" />
-
-<br />
-
 [![Instagram](https://img.shields.io/badge/Instagram-@prathm.dev-0D1117?style=flat-square&logo=instagram&logoColor=DC2626)](https://instagram.com/prathm.dev)
 [![GitHub](https://img.shields.io/badge/GitHub-prathm--null-0D1117?style=flat-square&logo=github&logoColor=F3F4F6)](https://github.com/prathm-null)
 [![SlateCast Live](https://img.shields.io/badge/Live-SlateCast-DC2626?style=flat-square&logo=render&logoColor=white)](https://slatecast.onrender.com)
@@ -34,6 +30,12 @@
 </div>
 
 ---
+
+<div align="center">
+
+<img src="./assets/whoami.svg" width="100%" alt="whoami --status" />
+
+</div>
 
 ### Shipped Work
 
