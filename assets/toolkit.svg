@@ -1,0 +1,16 @@
+<svg width="800" height="136" viewBox="0 0 800 136" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="136" fill="#0D1117" />
+  <rect x="6" y="6" width="788" height="124" rx="14" fill="#131720" stroke="#262D3D" stroke-width="1.2" />
+
+  
+  <text x="26" y="38" fill="#DC2626" font-family="&#39;JetBrains Mono&#39;, Consolas, monospace" font-size="13" font-weight="700">BUILDING WITH</text>
+  <text x="155" y="38" fill="#E5E7EB" font-family="&#39;JetBrains Mono&#39;, Consolas, monospace" font-size="13">Python · C · C++ · FastAPI · WebSockets · JS (ES6+) · HTML/CSS · Git</text>
+
+  
+  <text x="26" y="72" fill="#9CA3AF" font-family="&#39;JetBrains Mono&#39;, Consolas, monospace" font-size="13" font-weight="700">DAILY FOCUS</text>
+  <text x="155" y="72" fill="#D1D5DB" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, sans-serif" font-size="13">Data Structures &amp; Algorithms (Python 3), network protocols, &amp; desktop packaging</text>
+
+  
+  <text x="26" y="106" fill="#7C3AED" font-family="&#39;JetBrains Mono&#39;, Consolas, monospace" font-size="13" font-weight="700">NEXT HORIZON</text>
+  <text x="155" y="106" fill="#D1D5DB" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, sans-serif" font-size="13">Stepping deeper into Linux environments, OS internals, &amp; low-level systems</text>
+</svg>
