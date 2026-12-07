@@ -1,6 +1,12 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:161B22,100:0D1117&height=130&section=header&text=PRATHMESH%20KADAM&fontSize=34&fontColor=F3F4F6&fontAlignY=45&desc=prathm-null%20%C2%B7%20CSE%20Undergrad%20%C2%B7%20Building%20Lightweight%20Software&descSize=14&descColor=DC2626&descAlignY=72" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1E1B2E,100:7F1D1D&height=170&section=header&text=PRATHMESH%20KADAM&fontSize=36&fontColor=F3F4F6&fontAlignY=38&animation=fadeIn" width="100%" />
+
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=2800&pause=900&color=DC2626&center=true&vCenter=true&width=620&lines=prathm-null+%C2%B7+CSE+Undergrad+%C2%B7+Systems+%26+Automation;Building+lightweight%2C+zero-bloat+software+from+scratch;Python+%C2%B7+C+%C2%B7+C%2B%2B+%C2%B7+FastAPI+%C2%B7+WebSockets;Aut+viam+inveniam+aut+faciam." alt="Typing SVG" />
+</a>
+
+<br />
 
 [![Instagram](https://img.shields.io/badge/Instagram-@prathm.dev-161B22?style=flat-square&logo=instagram&logoColor=DC2626)](https://instagram.com/prathm.dev)
 [![GitHub](https://img.shields.io/badge/GitHub-prathm--null-161B22?style=flat-square&logo=github&logoColor=F3F4F6)](https://github.com/prathm-null)
@@ -74,6 +80,6 @@
 
 <br />
 
-<sub><em>"Aut viam inveniam aut faciam."</em> — I shall either find a way or make one.</sub>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1E1B2E,100:7F1D1D&height=90&section=footer&text=Aut%20viam%20inveniam%20aut%20faciam.&fontSize=15&fontColor=9CA3AF&fontAlignY=65" width="100%" />
 
 </div>
